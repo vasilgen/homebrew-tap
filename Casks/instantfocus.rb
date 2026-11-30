@@ -1,6 +1,6 @@
 cask "instantfocus" do
-  version "0.1.5"
-  sha256 "3437da550c7a4cc1f63fd34123d5676aba8e966556ff31bfac1ac2ec99653dcd"
+  version "0.1.6"
+  sha256 "efc0e41a606aef0c96886b8248ef6fa8ba80d1fb4a789cfaf91ed4b82a57d31a"
 
   url "https://github.com/vasilgen/instant-focus/releases/download/v#{version}/InstantFocus-#{version}.zip"
   name "InstantFocus"
