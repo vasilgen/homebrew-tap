@@ -1,28 +1,28 @@
 class Termamp < Formula
   desc "Internet radio in the terminal, with a playlist, an equalizer and a globe"
   homepage "https://termamp.com"
-  version "0.1.0"
+  version "0.1.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/vasilgen/termamp/releases/download/v0.1.0/termamp-aarch64-apple-darwin.tar.gz"
-      sha256 "83437b799c661914ce7e40bf208a995154b58eb52d4ab453cc037fe774072427"
+      url "https://github.com/vasilgen/termamp/releases/download/v0.1.1/termamp-aarch64-apple-darwin.tar.gz"
+      sha256 "99b288777a46cd16c9d971022b8ade1907e0563554cf26a7ae6fbd3957b42ce5"
     end
     on_intel do
-      url "https://github.com/vasilgen/termamp/releases/download/v0.1.0/termamp-x86_64-apple-darwin.tar.gz"
-      sha256 "8e1d238c026b1c9c9c7ad6f0bfc67c09755e1ad5aef88cec210a63f65a722e21"
+      url "https://github.com/vasilgen/termamp/releases/download/v0.1.1/termamp-x86_64-apple-darwin.tar.gz"
+      sha256 "9e4f682b2badee78ece92b71c4c066577e4ccf24103b7d46a6b986d51774d3d6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/vasilgen/termamp/releases/download/v0.1.0/termamp-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "be5680f00c99a352bf3654ac08f180d4f1803443b29028d4b2f57ad395ad5271"
+      url "https://github.com/vasilgen/termamp/releases/download/v0.1.1/termamp-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "4b8870b32605efe1efe2518845fb3b326484d6c9ef80adc292e5ee4d7f44fe25"
     end
     on_intel do
-      url "https://github.com/vasilgen/termamp/releases/download/v0.1.0/termamp-x86_64-unknown-linux-gnu.tar.gz"
-      sha256 "d9753bb6a9cf410c0128dff02985cb0693b40792d01afe30255ed2256f66be88"
+      url "https://github.com/vasilgen/termamp/releases/download/v0.1.1/termamp-x86_64-unknown-linux-gnu.tar.gz"
+      sha256 "342cf6f895fd0a24601b103302583550e031f02031bf2ab6fb71ab3d3d05303e"
     end
   end
 
